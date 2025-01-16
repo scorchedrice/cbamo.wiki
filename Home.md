@@ -1,7 +1,2 @@
-# Cbamo wiki
-
-## Categories
-- [Frontend] (Frontend)
-- [Backend] (Backend)
-- [Data] (Data)
-- [AI] (AI)
+# About
+- 스터디에서 진행한 내용을 정리하는 공간힙니다.
