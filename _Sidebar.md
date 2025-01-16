@@ -1,15 +1,9 @@
 # Navigation
 
-* [Frontend]()
-    * [React](React)
-    * [HTML & CSS](HTMLandCSS)
-    * [JavaScript](JavaScript)
+* [Frontend](Frontend)
+    * [React](Frontend.Framework.React)
+    * [HTML & CSS](Frontend.Language.HTMLandCSS)
+    * [JavaScript & TypeScript](Frontend.Language.JSandTS)
 
-* [Backend]()
-    * [Node.js](Nodejs)
-    * [Database](Database)
-    * [API](API)
-
-* [Data]()
-    * [Data Analysis](DataAnalysis)
-    * [Data Pipeline](DataPipeline)
+* [Backend](Backend)
+    * [Node](Backend.Node.AboutNode)
