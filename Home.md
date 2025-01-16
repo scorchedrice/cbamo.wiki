@@ -1,1 +1,7 @@
-Welcome to the cbamo wiki!
+# Cbamo wiki
+
+## Categories
+- [Frontend] (Frontend)
+- [Backend] (Backend)
+- [Data] (Data)
+- [AI] (AI)
