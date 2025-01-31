@@ -11,3 +11,6 @@
 - **한지웅**
   - [Github](https://github.com/scorchedrice)
   - wldnd2977@gmail.com
+- **이상무**
+  - [Github](https://github.com/sangmu0502)
+  - dltkdandl@naver.com
